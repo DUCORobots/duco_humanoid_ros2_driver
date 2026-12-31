@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>duco_r73_p_moveit_config</name>
+  <version>1.0.0</version>
+  <description>DUCO R73-P dual-arm MoveIt configuration</description>
+  <maintainer email="siasun_duco_rc@163.com">DUCO</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>ament_index_python</depend>
+  <exec_depend>joint_state_publisher</exec_depend>
+  <depend>duco_humanoid_description</depend>
+  <depend>duco_humanoid_driver</depend>
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+  <depend>moveit_configs_utils</depend>
+  <depend>moveit_ros_move_group</depend>
+  <depend>moveit_planners_ompl</depend>
+  <depend>moveit_simple_controller_manager</depend>
+  <depend>moveit_kinematics</depend>
+  <depend>moveit_ros_visualization</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>rviz2</depend>
+  <depend>xacro</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

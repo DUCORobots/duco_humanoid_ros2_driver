@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<robot name="r73_p">
+  <group name="left_arm">
+    <chain base_link="left_arm_base_link" tip_link="left_arm_link_7"/>
+  </group>
+  <group name="right_arm">
+    <chain base_link="right_arm_base_link" tip_link="right_arm_link_7"/>
+  </group>
+  <group name="both_arms">
+    <group name="left_arm"/>
+    <group name="right_arm"/>
+  </group>
+  <group_state name="home" group="left_arm">
+      <joint name="left_arm_joint_1" value="0"/>
+      <joint name="left_arm_joint_2" value="0"/>
+      <joint name="left_arm_joint_3" value="0"/>
+      <joint name="left_arm_joint_4" value="0"/>
+      <joint name="left_arm_joint_5" value="0"/>
+      <joint name="left_arm_joint_6" value="0"/>
+      <joint name="left_arm_joint_7" value="0"/>
+  </group_state>
+  <group_state name="home" group="right_arm">
+      <joint name="right_arm_joint_1" value="0"/>
+      <joint name="right_arm_joint_2" value="0"/>
+      <joint name="right_arm_joint_3" value="0"/>
+      <joint name="right_arm_joint_4" value="0"/>
+      <joint name="right_arm_joint_5" value="0"/>
+      <joint name="right_arm_joint_6" value="0"/>
+      <joint name="right_arm_joint_7" value="0"/>
+  </group_state>
+  <group_state name="home" group="both_arms">
+      <joint name="left_arm_joint_1" value="0"/>
+      <joint name="left_arm_joint_2" value="0"/>
+      <joint name="left_arm_joint_3" value="0"/>
+      <joint name="left_arm_joint_4" value="0"/>
+      <joint name="left_arm_joint_5" value="0"/>
+      <joint name="left_arm_joint_6" value="0"/>
+      <joint name="left_arm_joint_7" value="0"/>
+      <joint name="right_arm_joint_1" value="0"/>
+      <joint name="right_arm_joint_2" value="0"/>
+      <joint name="right_arm_joint_3" value="0"/>
+      <joint name="right_arm_joint_4" value="0"/>
+      <joint name="right_arm_joint_5" value="0"/>
+      <joint name="right_arm_joint_6" value="0"/>
+      <joint name="right_arm_joint_7" value="0"/>
+  </group_state>
+  <disable_collisions link1="left_arm_base_link" link2="left_arm_mount_link" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_mount_link" link2="left_arm_link_1" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_1" link2="left_arm_link_2" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_2" link2="left_arm_link_3" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_3" link2="left_arm_link_4" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_4" link2="left_arm_link_5" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_5" link2="left_arm_link_6" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_link_6" link2="left_arm_link_7" reason="Adjacent"/>
+  <disable_collisions link1="left_arm_base_link" link2="left_arm_link_1" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_base_link" link2="right_arm_mount_link" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_mount_link" link2="right_arm_link_1" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_1" link2="right_arm_link_2" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_2" link2="right_arm_link_3" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_3" link2="right_arm_link_4" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_4" link2="right_arm_link_5" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_5" link2="right_arm_link_6" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_link_6" link2="right_arm_link_7" reason="Adjacent"/>
+  <disable_collisions link1="right_arm_base_link" link2="right_arm_link_1" reason="Adjacent"/>
+</robot>

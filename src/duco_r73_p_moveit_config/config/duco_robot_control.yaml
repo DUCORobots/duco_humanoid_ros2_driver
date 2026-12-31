@@ -1,0 +1,31 @@
+DucoDriver:
+  ros__parameters:
+    left_arm_port: 7003
+    right_arm_port: 7004
+    left_arm_joints: [
+      left_arm_joint_1,
+      left_arm_joint_2,
+      left_arm_joint_3,
+      left_arm_joint_4,
+      left_arm_joint_5,
+      left_arm_joint_6,
+      left_arm_joint_7
+      ]
+    right_arm_joints: [
+      right_arm_joint_1,
+      right_arm_joint_2,
+      right_arm_joint_3,
+      right_arm_joint_4,
+      right_arm_joint_5,
+      right_arm_joint_6,
+      right_arm_joint_7
+      ]
+    arm_domain: 1
+    servo_send_period_ms: 8
+    servo_watchdog_timeout_ms: 100
+    track_velocity: 1.5
+    track_acceleration: 1.0
+    track_goal_tolerance: 0.02
+    task_timeout_s: 120.0
+    # Warn if confirmation is still pending; keep checking and blocking new motion.
+    stop_confirmation_warning_ms: 2000

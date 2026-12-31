@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>duco_humanoid_description</name>
+  <version>1.0.0</version>
+  <description>DUCO humanoid robot models</description>
+  <maintainer email="siasun_duco_rc@163.com">DUCO</maintainer>
+  <license>Apache-2.0</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>xacro</depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

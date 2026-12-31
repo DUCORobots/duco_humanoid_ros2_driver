@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<robot name="r73_p" xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:arg name="mounts_file"
+    default="$(find duco_r73_p_moveit_config)/config/mounts.yaml"/>
+
+  <xacro:include filename="$(find duco_humanoid_description)/urdf/r73_p/r73_p_dual_arm.urdf.xacro"/>
+
+  <xacro:property name="mounts"
+    value="${xacro.load_yaml('$(arg mounts_file)')}"/>
+
+  <xacro:r73_p_dual_arm
+    left_xyz="${mounts.left.xyz}" left_rpy="${mounts.left.rpy}"
+    right_xyz="${mounts.right.xyz}" right_rpy="${mounts.right.rpy}"/>
+</robot>

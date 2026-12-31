@@ -1,0 +1,6 @@
+moveit_setup_assistant_config:
+  urdf:
+    package: duco_r73_p_moveit_config
+    relative_path: config/r73_p.urdf.xacro
+  srdf:
+    relative_path: config/r73_p.srdf

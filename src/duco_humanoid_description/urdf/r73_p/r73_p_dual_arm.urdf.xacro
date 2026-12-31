@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+  <xacro:macro name="r73_p_dual_arm" params="left_xyz left_rpy right_xyz right_rpy">
+    <link name="base_link"/>
+
+    <joint
+      name="left_arm_mount" 
+      type="fixed">
+      <parent
+        link="base_link"/>
+      <child
+        link="left_arm_base_link"/>
+      <origin
+        xyz="${left_xyz}" 
+        rpy="${left_rpy}"/>
+    </joint>
+    <xacro:include filename="$(find duco_humanoid_description)/urdf/r73_p/r73_p_left.urdf"/>
+
+    <joint
+      name="right_arm_mount" 
+      type="fixed">
+      <parent
+        link="base_link"/>
+      <child
+        link="right_arm_base_link"/>
+      <origin
+        xyz="${right_xyz}" 
+        rpy="${right_rpy}"/>
+    </joint>
+    <xacro:include filename="$(find duco_humanoid_description)/urdf/r73_p/r73_p_right.urdf"/>
+  </xacro:macro>
+</robot>

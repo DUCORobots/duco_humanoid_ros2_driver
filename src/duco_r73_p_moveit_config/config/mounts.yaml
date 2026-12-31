@@ -1,0 +1,9 @@
+# half body torso reference, with the standalone arm base-to-J1 offsets removed.
+# Override with the installation poses (metres and radians) for the physical setup.
+
+left:
+  xyz: "-0.000000400 -0.130000000 0.302000365"
+  rpy: "1.57680933 1.57024477 0.00601664"
+right:
+  xyz: "-0.000000977 0.130000000 0.301999748"
+  rpy: "-1.57068357 1.55049140 0.00010385"
